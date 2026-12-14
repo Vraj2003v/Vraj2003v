@@ -2,6 +2,10 @@
 <p align="center">Master of Applied Computing @ University of Windsor · AI/ML · Computer Vision · Full-stack</p>
 
 <p align="center">
+  <img src="assets/snake-eats.svg" width="100%" alt="A snake eating every square on my GitHub contribution graph.">
+</p>
+
+<p align="center">
   <a href="https://vraj2003v.github.io/Vraj2003v/">
     <img src="assets/snake-ladder.svg" width="100%" alt="Snake and ladder game played on my GitHub contribution graph. Click to play.">
   </a>
